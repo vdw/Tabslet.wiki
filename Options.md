@@ -12,7 +12,7 @@ $('.tabs_hover').tabslet({
 });
 ```
 
-### "mouseevent" option
+### "_mouseevent_" option
 * Select tab on click or on hover
 * options: _click_, _hover_
 ```javascript
@@ -21,7 +21,7 @@ $('.tabs_hover').tabslet({
 });
 ```
 
-### "attribute" option
+### "_attribute_" option
 * Use href or alt attribute to select tabs
 * options: _href_, _alt_
 ```javascript
