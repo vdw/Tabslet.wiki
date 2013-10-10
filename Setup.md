@@ -1,12 +1,12 @@
 # Setup instructions
 
 ### Include jQuery at your document's footer
-```
-<script type="text/javascript" src="jquery-2.0.2.min.js"><\/script>
+```javascript
+<script type="text/javascript" src="jquery-2.0.2.min.js"></script>
 ```
 
 ### Next include Tabslet
-```
+```javascript
 <script type="text/javascript" src="jquery.tabslet.min.js"></script>
 ```
 
