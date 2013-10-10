@@ -20,3 +20,12 @@ $('.tabs_hover').tabslet({
 	mouseevent: 'hover'
 });
 ```
+
+### "attribute" option
+* Use href or alt attribute to select tabs
+* options: _href_, _alt_
+```javascript
+$('.tabs_hover').tabslet({
+	attribute: 'href'
+});
+```
