@@ -4,4 +4,4 @@
 * How to [[Setup]] the plugin on your website.
 
 ## Customization
-* Options
+* [[Options]]
