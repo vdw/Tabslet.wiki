@@ -12,7 +12,7 @@ $('.tabs_hover').tabslet({
 });
 ```
 
-## "mouseevent" option
+### "mouseevent" option
 * available options: click, hover
 ```javascript
 $('.tabs_hover').tabslet({
