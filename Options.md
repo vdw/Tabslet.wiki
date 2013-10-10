@@ -2,7 +2,7 @@
 
 ## Default Options
 ```javascript
-$('.tabs_hover').tabslet({
+$('.tabs').tabslet({
 	mouseevent: 'click',
 	attribute:  'href',
 	animation:  false,
@@ -16,7 +16,7 @@ $('.tabs_hover').tabslet({
 * Select tab on click or on hover
 * options: _click_, _hover_
 ```javascript
-$('.tabs_hover').tabslet({
+$('.tabs').tabslet({
 	mouseevent: 'hover'
 });
 ```
@@ -25,16 +25,44 @@ $('.tabs_hover').tabslet({
 * Use href or alt attribute to select tabs
 * options: _href_, _alt_
 ```javascript
-$('.tabs_hover').tabslet({
+$('.tabs').tabslet({
 	attribute: 'alt'
 });
 ```
 
 ### "_animation_" option
 * Enables javascript animation effect on tabs change
-* options: _href_, _alt_
+* options: _false_, _true_
 ```javascript
-$('.tabs_hover').tabslet({
+$('.tabs').tabslet({
 	animation: true
+});
+```
+
+### "_autorotate_" option
+* Enables automatic rotation of the tabs
+* options: _false_, _true_
+```javascript
+$('.tabs').tabslet({
+	autorotate: true
+});
+```
+
+### "_delay_" option
+* Sets the delay on automatic rotation
+* options: _number_in_ms_
+```javascript
+$('.tabs').tabslet({
+        autorotate: true,
+	delay: 6000
+});
+```
+
+### "_active_" option
+* Select which tab will be visible at the beginning
+* options: _number_
+```javascript
+$('.tabs').tabslet({
+        active: 1
 });
 ```
