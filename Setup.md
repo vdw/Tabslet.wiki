@@ -7,7 +7,8 @@
 `<script type="text/javascript" src="jquery.tabslet.min.js"></script>`
 
 ### Create the following html structure
-`<div class='tabs'>
+```html
+<div class='tabs'>
 	<ul class='horizontal'>
 		<li><a href="#tab-1">Tab 1</a></li>
 		<li><a href="#tab-2">Tab 2</a></li>
@@ -16,7 +17,8 @@
 	<div id='tab-1'></div>
 	<div id='tab-2'></div>
 	<div id='tab-3'></div>
-</div>`
+</div>
+```
 
 ### Initialize Tabslet using the following two ways
 
