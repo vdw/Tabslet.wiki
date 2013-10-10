@@ -2,12 +2,12 @@
 
 ### Include jQuery at your document's footer
 ```javascript
-<script type="text/javascript" src="jquery-2.0.2.min.js"></script>
+<script type="text/javascript" src="jquery-2.0.2.min.js">
 ```
 
 ### Next include Tabslet
 ```javascript
-<script type="text/javascript" src="jquery.tabslet.min.js"></script>
+<script type="text/javascript" src="jquery.tabslet.min.js">
 ```
 
 ### Create the following html structure
