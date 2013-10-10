@@ -14,7 +14,7 @@ $('.tabs_hover').tabslet({
 
 ### "mouseevent" option
 * Select tab on click or on hover
-* options: click, hover
+* options: _click_, _hover_
 ```javascript
 $('.tabs_hover').tabslet({
 	mouseevent: 'hover'
