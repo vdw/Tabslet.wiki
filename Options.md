@@ -26,6 +26,15 @@ $('.tabs_hover').tabslet({
 * options: _href_, _alt_
 ```javascript
 $('.tabs_hover').tabslet({
-	attribute: 'href'
+	attribute: 'alt'
+});
+```
+
+### "_animation_" option
+* Enables javascript animation effect on tabs change
+* options: _href_, _alt_
+```javascript
+$('.tabs_hover').tabslet({
+	animation: true
 });
 ```
