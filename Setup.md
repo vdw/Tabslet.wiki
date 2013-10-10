@@ -23,11 +23,13 @@
 ### Initialize Tabslet using the following two ways
 
 **Default way**
-`
+```javascript
 $(document).ready(function() {
 	$('.tabs').tabslet();
 });
-`
+```
 
 **Using a data attribute**
-`<div class='tabs' data-toggle="tabslet">`
+```html
+<div class='tabs' data-toggle="tabslet">
+```
