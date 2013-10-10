@@ -1,3 +1,3 @@
 # Documentation Overview
 ## Basic plugin information
-* Demo page (and Demo implementation information).
+* [Demo](http://vdw.github.io/Tabslet/) page (and Demo implementation information).
