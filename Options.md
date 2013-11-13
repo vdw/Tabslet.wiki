@@ -50,11 +50,23 @@ $('.tabs').tabslet({
 
 ### "_delay_" option
 * Sets the delay on automatic rotation
-* options: _number_in_ms_
+* options: _number_ _in_ms_
 ```javascript
 $('.tabs').tabslet({
         autorotate: true,
 	delay: 6000
+});
+```
+
+### "_controls_" options
+* Set previous and next element
+* options: _element class_
+```javascript
+$('.tabs').tabslet({
+	controls: {
+		prev: '.prev',
+		next: '.next'
+	}
 });
 ```
 
