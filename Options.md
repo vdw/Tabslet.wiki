@@ -8,11 +8,15 @@ $('.tabs').tabslet({
 	animation:  false,
 	autorotate: false,
 	delay:      6000,
-	active:     1
+	active:     1,
+	controls:   {
+		prev: '.prev',
+		next: '.next'
+	}
 });
 ```
 
-### "_mouseevent_" option
+### "_mouseevent_" option 
 * Select tab on click or on hover
 * options: _click_, _hover_
 ```javascript
