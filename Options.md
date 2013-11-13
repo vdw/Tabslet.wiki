@@ -1,6 +1,4 @@
-# Options
-
-## Default Options
+### Default Options
 ```javascript
 $('.tabs').tabslet({
 	mouseevent: 'click',
