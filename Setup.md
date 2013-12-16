@@ -11,7 +11,7 @@
 <script type="text/javascript" src="jquery.tabslet.min.js">
 ```
 
-### Create the following html structure
+### 3. Create the following html structure
 ```html
 <div class='tabs'>
 	<ul class='horizontal'>
@@ -25,7 +25,7 @@
 </div>
 ```
 
-### Initialize Tabslet using the following two ways
+### 4. Initialize Tabslet using the following two ways
 
 **Default way**
 ```javascript
