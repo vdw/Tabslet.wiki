@@ -1,4 +1,5 @@
-# Setup instructions
+[Table of Contents](https://github.com/vdw/Tabslet/wiki/_pages)
+## Setup instructions
 
 ### Include jQuery at your document's footer
 ```javascript
