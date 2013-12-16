@@ -1,3 +1,4 @@
+[Table of Contents](https://github.com/vdw/Tabslet/wiki/_pages)
 ### Default Options
 ```javascript
 $('.tabs').tabslet({
