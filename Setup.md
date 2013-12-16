@@ -1,3 +1,5 @@
+# Setup instructions
+
 ### Include jQuery at your document's footer
 ```javascript
 <script type="text/javascript" src="jquery-2.0.2.min.js">
