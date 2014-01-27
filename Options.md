@@ -38,6 +38,7 @@ $('.tabs').tabslet({
 ### "_animation_" option
 * Enables javascript animation effect on tabs change
 * options: _false_, _true_
+
 ```javascript
 $('.tabs').tabslet({
 	animation: true
@@ -47,6 +48,7 @@ $('.tabs').tabslet({
 ### "_autorotate_" option
 * Enables automatic rotation of the tabs
 * options: _false_, _true_
+
 ```javascript
 $('.tabs').tabslet({
 	autorotate: true
@@ -56,6 +58,7 @@ $('.tabs').tabslet({
 ### "_delay_" option
 * Sets the delay on automatic rotation
 * options: _number_ _in ms_
+
 ```javascript
 $('.tabs').tabslet({
         autorotate: true,
@@ -66,6 +69,7 @@ $('.tabs').tabslet({
 ### "_controls_" options
 * Set previous and next element
 * options: _element class_
+
 ```javascript
 $('.tabs').tabslet({
 	controls: {
@@ -78,6 +82,7 @@ $('.tabs').tabslet({
 ### "_active_" option
 * Select which tab will be visible at the beginning
 * options: _number_
+
 ```javascript
 $('.tabs').tabslet({
         active: 1
