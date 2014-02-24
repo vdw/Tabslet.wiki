@@ -2,14 +2,14 @@
 ### Default Options
 ```javascript
 $('.tabs').tabslet({
-	mouseevent: 'click',
-	attribute:  'href',
-	animation:  false,
-	autorotate: false,
-	stoponover: false,
-	delay:      6000,
-	active:     1,
-	controls:   {
+	mouseevent:   'click',
+	attribute:    'href',
+	animation:    false,
+	autorotate:   false,
+	pauseonhover: true,
+	delay:        2000,
+	active:       1,
+	controls:     {
 		prev: '.prev',
 		next: '.next'
 	}
@@ -56,8 +56,8 @@ $('.tabs').tabslet({
 });
 ```
 
-### "_stoponover_" option
-* Stops autorotation when the mouse is over the tabs
+### "_pauseonhover_" option
+* Stops autorotation as long as the mouse is over the tabs
 * options: _false_, _true_
 
 ```javascript
