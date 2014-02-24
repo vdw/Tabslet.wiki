@@ -55,6 +55,17 @@ $('.tabs').tabslet({
 });
 ```
 
+### "_stoponover_" option
+* Stops autorotation when the mouse is over the tabs
+* options: _false_, _true_
+
+```javascript
+$('.tabs').tabslet({
+	autorotate: true,
+	stoponover: true
+});
+```
+
 ### "_delay_" option
 * Sets the delay on automatic rotation
 * options: _number_ _in ms_
