@@ -63,7 +63,7 @@ $('.tabs').tabslet({
 ```javascript
 $('.tabs').tabslet({
 	autorotate: true,
-	stoponover: true
+	pauseonhover: true
 });
 ```
 
