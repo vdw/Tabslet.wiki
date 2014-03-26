@@ -37,4 +37,6 @@ $(document).ready(function() {
 **Using a data attribute**
 ```html
 <div class='tabs' data-toggle="tabslet">
+	...
+</div>
 ```
