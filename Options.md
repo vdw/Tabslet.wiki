@@ -102,4 +102,4 @@ $('.tabs').tabslet({
 });
 ```
    
-Note: _Except control options, all the other options can be set via data attributes._
+**Note**: _Except control options, all the other options can be set via data attributes._
