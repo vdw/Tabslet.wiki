@@ -1,4 +1,7 @@
 [Table of Contents](https://github.com/vdw/Tabslet/wiki/_pages)
+   
+Note: _Except control options, all the other options can be set via data attributes._
+   
 ### Default Options
 ```javascript
 $('.tabs').tabslet({
