@@ -1,7 +1,5 @@
 [Table of Contents](https://github.com/vdw/Tabslet/wiki/_pages)
-   
-Note: _Except control options, all the other options can be set via data attributes._
-   
+
 ### Default Options
 ```javascript
 $('.tabs').tabslet({
@@ -81,6 +79,16 @@ $('.tabs').tabslet({
 });
 ```
 
+### "_active_" option
+* Select which tab will be visible at the beginning
+* options: _number_
+
+```javascript
+$('.tabs').tabslet({
+        active: 1
+});
+```
+
 ### "_controls_" options
 * Set previous and next element
 * options: _element class_
@@ -93,13 +101,5 @@ $('.tabs').tabslet({
 	}
 });
 ```
-
-### "_active_" option
-* Select which tab will be visible at the beginning
-* options: _number_
-
-```javascript
-$('.tabs').tabslet({
-        active: 1
-});
-```
+   
+Note: _Except control options, all the other options can be set via data attributes._
