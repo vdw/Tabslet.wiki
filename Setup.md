@@ -14,7 +14,7 @@
 ### Create the following html structure
 ```html
 <div class='tabs'>
-	<ul class='horizontal'>
+	<ul>
 		<li><a href="#tab-1">Tab 1</a></li>
 		<li><a href="#tab-2">Tab 2</a></li>
 		<li><a href="#tab-3">Tab 3</a></li>
