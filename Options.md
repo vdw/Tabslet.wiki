@@ -81,7 +81,7 @@ $('.tabs').tabslet({
 
 ### "_active_" option
 * Select which tab will be visible at the beginning
-* options: _number_
+* options: _number_ or _false_
 
 ```javascript
 $('.tabs').tabslet({
