@@ -90,6 +90,16 @@ $('.tabs').tabslet({
 });
 ```
 
+### "_container_" option
+* Overrides the default html structure and sets the proper tabs container
+* options: _element class or id_ or _false_
+
+```javascript
+$('.tabs').tabslet({
+        container: '#container_id'
+});
+```
+
 ### "_controls_" options
 * Set previous and next element
 * options: _element class_
