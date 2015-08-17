@@ -10,7 +10,7 @@ $('.tabs').tabslet({
 	pauseonhover: true,
 	delay:        2000,
 	active:       1,
-        container:    false
+    container:    false
 	controls:     {
 		prev: '.prev',
 		next: '.next'
