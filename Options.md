@@ -58,6 +58,16 @@ $('.tabs').tabslet({
 });
 ```
 
+### "_deeplinking_" option
+* Enables deep linking support and changes the active tab based on the location hash
+* options: _false_, _true_
+
+```javascript
+$('.tabs').tabslet({
+	deeplinking: true
+});
+```
+
 ### "_pauseonhover_" option
 * Stops autorotation as long as the mouse is over the tabs
 * options: _false_, _true_
