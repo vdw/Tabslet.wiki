@@ -1,6 +1,10 @@
 [Table of Contents](https://github.com/vdw/Tabslet/wiki/_pages)
 
-### Available Methods
+### The "_destroy_" method
 
-## Destroy
+Removes the Tabslet instance from an element
+
+```javascript
+$('.tabs').trigger('destroy')
+```
 
