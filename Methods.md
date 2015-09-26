@@ -23,3 +23,11 @@ Goes to the previous tab
 ```javascript
 $('.tabs').trigger('prev');
 ```
+
+### The "_show_" method
+
+Activates a specific tab
+
+```javascript
+$('.tabs').trigger('show', '#tab-1');
+```
