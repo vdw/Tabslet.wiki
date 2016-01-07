@@ -25,9 +25,9 @@
 </div>
 ```
 
-### Initialize Tabslet using the following two ways
+### Initialize Tabslet using one of the following ways
 
-**Default way**
+**Default**
 ```javascript
 $(document).ready(function() {
 	$('.tabs').tabslet();
