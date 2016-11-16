@@ -7,6 +7,7 @@ $('.tabs').tabslet({
 	attribute:    'href',
 	animation:    false,
 	autorotate:   false,
+        deeplinking:  false,
 	pauseonhover: true,
 	delay:        2000,
 	active:       1,
